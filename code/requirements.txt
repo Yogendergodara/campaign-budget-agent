@@ -1,0 +1,5 @@
+openai==3.68.0
+pydantic==2.12.5
+opencv-python-headless==4.13.0.92
+python-dotenv==1.0.1
+pytest==9.0.2

@@ -1,0 +1,11 @@
+/output.csv
+*.zip
+.env
+cache/
+log.txt
+code/traces/
+__pycache__/
+.pytest_cache/
+docs/
+submission-stage/
+agent-trace/
